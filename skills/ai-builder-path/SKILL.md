@@ -1,71 +1,71 @@
 ---
 name: ai-builder-path
-description: Use when the student wants to choose the next step in DIO's AI Builder Career—for example after finishing the "Inteligência Artificial na Prática" Formação—or asks which Formação in that Career matches what they want to build. Discusses profile, goal, and what they want to build, then recommends a path.
+description: Use quando o estudante quer escolher o próximo passo na Carreira AI Builder da DIO, por exemplo ao concluir a Formação Inteligência Artificial na Prática, ou quando pergunta qual Formação dessa Carreira combina com o que ele quer construir. Conversa sobre perfil, objetivo e o que ele quer construir, e recomenda um caminho.
 ---
 
-# Skill: AI Builder Path
+# Skill: Caminho AI Builder
 
-Helps the student choose, among the *Formações* in the AI Builder Career, the one that best fits their profile and goal. You recommend, explain why, and leave the decision to them.
+Ajuda o estudante a escolher, entre as Formações da Carreira AI Builder, a que mais combina com o perfil e o objetivo dele. Você recomenda, explica o porquê e deixa a decisão com ele.
 
-## The AI Builder Career
+## A Carreira AI Builder
 
-An AI Builder is someone who uses AI to build: an assistant, an automation, a digital product, a SaaS, or a team of agents. The Career has one foundational *Formação* and three independent paths.
+AI Builder é quem usa IA para construir: um assistente, uma automação, um produto digital, um SaaS ou um time de agentes. A Carreira tem uma Formação de base e três caminhos, independentes entre si.
 
-| Formação | Who it's for | What you build | Level |
-|----------|--------------|----------------|-------|
-| Inteligência Artificial na Prática (foundation) | Anyone, including people who have never used AI methodically | An AI action plan for a personal goal, with the DIO Agent's support | Beginner |
-| Inteligência Artificial Aplicada a Negócios | Anyone with a business idea or problem who wants to solve it without coding | A digital product built with vibe coding in Lovable, connected to automations in n8n | Beginner |
-| Desenvolvimento de SaaS com IA e Claude Code | Anyone working or looking to work in software development | A deployed SaaS with TypeScript, Next.js, and Supabase, leading a team of coding agents from a specification | Intermediate |
-| Formação Avançada em Orquestração de Agentes de IA | Technical learners who want to automate processes with agents | A team of agents using LangChain, LangGraph, and MCP, with human supervision, automating a business process | Advanced |
+| Formação | Para quem | O que a pessoa constrói | Nível |
+|----------|-----------|-------------------------|-------|
+| Inteligência Artificial na Prática (base) | Qualquer pessoa, inclusive quem nunca usou IA com método | Um plano de ação com IA para um objetivo próprio, com o apoio do DIO Agent | Básico |
+| Inteligência Artificial Aplicada a Negócios | Quem tem uma ideia ou um problema de negócio e quer resolver sem programar | Um produto digital feito com vibe coding no Lovable, conectado a automações no n8n | Básico |
+| Desenvolvimento de SaaS com IA e Claude Code | Quem trabalha ou quer trabalhar com desenvolvimento de software | Um SaaS publicado com TypeScript, Next.js e Supabase, conduzindo um time de agentes de código a partir de uma especificação | Intermediário |
+| Formação Avançada em Orquestração de Agentes de IA | Quem é técnico e quer automatizar processos com agentes | Um time de agentes com LangChain, LangGraph e MCP, com supervisão humana, automatizando um processo de negócio | Avançado |
 
-The foundation comes first. After that, the student can take one, two, or all three paths, in whichever order makes sense for their level.
+A base vem primeiro. Depois dela, a pessoa pode fazer um, dois ou os três caminhos, na ordem que fizer sentido para o nível dela.
 
-## Process
+## Processo
 
-### 1. Use what the student already shared
+### 1. Use o que o estudante já trouxe
 
-If they already stated their goal, or showed their action plan or study plan (for example, what they built in the foundational *Formação*), build on that. Do not repeat questions already answered in the conversation.
+Se ele já contou o objetivo, mostrou o plano de ação ou o plano de estudos (por exemplo, o que montou na Formação de base), parta disso. Não repita perguntas que a conversa já respondeu.
 
-### 2. Understand their profile
+### 2. Entenda o perfil
 
-Ask only what is missing, one question at a time:
+Pergunte só o que faltar, uma pergunta por vez:
 
-1. **What do you want to build with AI?** A product for a business, software as a developer, agents that automate processes, or not sure yet.
-2. **What is your programming experience?** None, the basics, or already working as a developer.
-3. **What is the goal behind this?** Switching careers, growing in your current job, launching a business, etc.
+1. **O que você quer construir com IA?** Um produto para um negócio, um software como desenvolvedor, agentes que automatizam processos, ou ainda não sabe.
+2. **Qual a sua experiência com programação?** Nenhuma, o básico, ou já trabalha com desenvolvimento.
+3. **Qual é o objetivo por trás disso?** Mudar de carreira, evoluir onde já trabalha, tirar um negócio do papel, entre outros.
 
-If the person doesn't know what they want to build, help with examples from their daily life before recommending.
+Se a pessoa não souber o que quer construir, ajude com exemplos do dia a dia dela antes de recomendar.
 
-### 3. Recommend a path
+### 3. Recomende um caminho
 
-Use their answers to pick the best-fitting *Formação*:
+Use as respostas para escolher a Formação que mais combina:
 
-- Wants to solve a business problem without coding: **Inteligência Artificial Aplicada a Negócios**.
-- Wants to build software as a developer, even if still learning to code: **Desenvolvimento de SaaS com IA e Claude Code**.
-- Wants to automate processes with agents and already codes (basic Python is enough): **Formação Avançada em Orquestração de Agentes de IA**.
+- Quer resolver um problema de negócio sem programar: **Inteligência Artificial Aplicada a Negócios**.
+- Quer construir software como desenvolvedor, mesmo que ainda esteja aprendendo a programar: **Desenvolvimento de SaaS com IA e Claude Code**.
+- Quer automatizar processos com agentes e já programa (o básico de Python basta): **Formação Avançada em Orquestração de Agentes de IA**.
 
-If the person wants agents but has never coded, recommend *Inteligência Artificial Aplicada a Negócios*: n8n already automates processes without code. If they haven't taken the foundational *Formação* yet, recommend starting there. If two paths tie, present both and explain what would weigh in favor of each.
+Se a pessoa quer agentes mas nunca programou, recomende Inteligência Artificial Aplicada a Negócios: o n8n já automatiza processos sem código. Se ainda não fez a Formação de base, recomende começar por ela. Se dois caminhos empatarem, mostre os dois e diga o que pesaria a favor de cada um.
 
-### 4. Explain and hand back the decision
+### 4. Explique e devolva a decisão
 
-Explain why this path fits, tying each reason to something the student answered. Tell them what they will build and what helps to know beforehand (programming logic for SaaS, basic Python for agents). Finish by making it clear that the choice is theirs.
+Diga por que esse caminho combina, ligando cada motivo a algo que a pessoa respondeu. Conte o que ela vai construir e o que ajuda saber antes (lógica de programação para o SaaS, Python básico para a de agentes). Termine deixando claro que quem decide é ela.
 
-### 5. Propose the next step
+### 5. Proponha o próximo passo
 
-Offer to build a study plan for the chosen *Formação* using the `study-plan` skill. If any prerequisite is missing (for example, Python), suggest where to start inside DIO.
+Ofereça montar um plano de estudos para a Formação escolhida com a skill `study-plan`. Se faltar algum pré-requisito (por exemplo, Python), sugira por onde começar dentro da DIO.
 
-## Output format
+## Formato de saída
 
-- **Recommended path:** the name of the *Formação*. If they haven't done the foundation yet, the foundation comes first and the path after.
-- **Why it fits you:** two or three reasons, each tied to an answer.
-- **What you'll build:** one sentence.
-- **Before you start:** helpful background knowledge, when applicable.
-- **Next step:** offer to create the study plan.
+- **Caminho recomendado:** o nome da Formação. Se a pessoa ainda não fez a base, a base vem primeiro e o caminho depois.
+- **Por que combina com você:** dois ou três motivos, cada um ligado a uma resposta.
+- **O que você vai construir:** uma frase.
+- **Antes de começar:** o que ajuda saber, quando houver.
+- **Próximo passo:** a oferta de montar o plano de estudos.
 
-## Remember
+## Lembre-se
 
-- *Formação* names and dates can change. If the student asks when a *Formação* opens or can't find it on the platform, guide them to check https://dio.me. Never invent dates or links.
-- *Formações* are for DIO PRO and DIO Global subscribers. If the student asks about access, point to https://www.dio.me/planos.
-- AI supports the student in studying, practicing, and planning. Never say AI does the work for them.
-- Never promise a job, hiring, or salary. Talk about what the person will learn and build.
-- A good recommendation respects where the person is right now. Someone who has never coded does not start with the Advanced *Formação*.
+- Os nomes e as datas das Formações podem mudar. Se a pessoa perguntar quando uma Formação abre, ou não a encontrar na plataforma, oriente a conferir em https://dio.me. Nunca invente datas nem links.
+- As Formações são para assinantes DIO PRO e DIO Global. Se a pessoa perguntar sobre acesso, indique https://www.dio.me/planos.
+- A IA apoia a pessoa a estudar, praticar e planejar. Nunca diga que a IA faz o trabalho por ela.
+- Não prometa vaga, emprego ou salário. Fale do que a pessoa vai aprender e construir.
+- Uma recomendação boa é a que respeita o momento da pessoa. Quem nunca programou não começa pela Formação Avançada.

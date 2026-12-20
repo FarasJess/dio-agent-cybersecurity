@@ -1,44 +1,44 @@
-# Connect You.com search (MCP)
+# Conectar a busca do You.com (MCP)
 
-The `web-search` skill uses your harness's built-in web search. **If your harness already searches the web, you don't need this guide.** It is for anyone using a harness without built-in search: in that case, **You.com** search connects through an **MCP** server (a standard way to connect tools to an agent, explained in the [Glossary](glossary.md)), providing the `you-search` tool without the agent having to run any scripts.
+A skill `web-search` usa a busca na web do seu harness. **Se o seu harness já pesquisa na web, você não precisa deste guia.** Ele serve para quem usa um harness sem busca própria: aí a busca do **You.com** entra por um servidor **MCP** (um jeito padrão de conectar ferramentas ao agente, explicado no [Glossário](glossary.md)), que oferece a ferramenta `you-search` sem que o agente precise rodar nenhum script.
 
-You connect it once. After that, the tool is available in every conversation.
+Você conecta uma única vez. Depois, a ferramenta fica disponível em toda conversa.
 
-## Recommended option for students: free, no sign-up
+## Opção recomendada para estudantes: gratuita, sem cadastro
 
-You.com offers a free MCP address (the *endpoint*) to try out, **no API key and no sign-up required**:
+O You.com oferece um endereço MCP gratuito (o *endpoint*) para experimentar, **sem chave e sem cadastro**:
 
 ```
 https://api.you.com/mcp?profile=free
 ```
 
-This is enough for most study questions and is the recommended way to get started. It provides the `you-search` tool (web and news search, with language, country, and date filters).
+É o suficiente para a maioria das dúvidas de estudo, e é o caminho recomendado para começar. Ele oferece a ferramenta `you-search` (busca na web e notícias, com filtros de idioma, país e data).
 
-## How to connect in your harness
+## Como conectar no seu harness
 
-The exact steps depend on your harness. The idea is always the same: register the endpoint above as an MCP server.
+O passo exato depende do harness. A ideia é sempre a mesma: registrar o endpoint acima como um servidor MCP.
 
 ### Claude Code
 
-In your terminal:
+No terminal:
 
 ```bash
 claude mcp add --transport http you-com "https://api.you.com/mcp?profile=free"
 ```
 
-### Google Antigravity / other harnesses
+### Google Antigravity / outros harnesses
 
-Look for your harness's **MCP servers** settings and add an HTTP server pointing to `https://api.you.com/mcp?profile=free`. Your harness's official documentation shows where that setting lives.
+Procure a configuração de **MCP servers** do harness e adicione um servidor HTTP apontando para `https://api.you.com/mcp?profile=free`. A documentação oficial do harness mostra onde fica essa configuração.
 
-## How to verify it worked
+## Como saber que funcionou
 
-Once connected, the `you-search` tool appears in the agent's tool list. Ask something time-sensitive, like *"what is the current stable version of Node?"*, and see if the agent searches and answers with cited sources. If it searches and cites sources, the `web-search` skill is ready to use.
+Depois de conectar, a ferramenta `you-search` aparece na lista de ferramentas do agente. Peça algo atual, como *"qual a versão estável do Node hoje?"*, e veja se o agente pesquisa e responde citando fontes. Se ele pesquisar e citar as fontes, a skill `web-search` já está pronta para uso.
 
-## Need more features?
+## Precisa de mais recursos?
 
-Beyond the free option, You.com offers a plan with an API key that unlocks additional features (such as full-page content extraction and deep research) and higher limits. Authentication for that plan is handled directly by You.com. Check the official documentation for up-to-date setup instructions:
+Além da opção gratuita, o You.com oferece um plano com chave de API que libera recursos adicionais (como extração de conteúdo completo de página e pesquisa aprofundada) e limites maiores. A autenticação desse plano é feita pelo próprio You.com. Consulte a documentação oficial para o passo a passo atualizado:
 
-- Platform and keys: https://you.com/platform/api-keys
-- API/MCP documentation: https://you.com/docs
+- Plataforma e chaves: https://you.com/platform/api-keys
+- Documentação da API/MCP: https://you.com/docs
 
-> Security: if you ever use an API key, it is personal. Keep it only in an environment variable (for example `YDC_API_KEY`), never inside versioned files or commits. If it leaks, generate a new one at https://you.com/platform/api-keys.
+> Segurança: se um dia você usar uma chave de API, ela é pessoal. Mantenha-a apenas em variável de ambiente (por exemplo `YDC_API_KEY`), nunca dentro de arquivos versionados nem em commits. Se ela vazar, gere uma nova em https://you.com/platform/api-keys.

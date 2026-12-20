@@ -1,56 +1,56 @@
-# Security Basics
+# Fundamentos de segurança
 
-## Vulnerability, Threat, and Risk
+## Vulnerabilidade, ameaça e risco
 
-- **Vulnerability:** a weakness in a system, code, configuration, or process that could be exploited. Example: a login that builds SQL by concatenating user input.
-- **Threat:** someone or something that could exploit a vulnerability, such as an external attacker, a malicious insider, or automated scanners on the internet.
-- **Risk:** the chance that a threat exploits a vulnerability, combined with the harm it would cause. A vulnerability with no reachable threat carries low risk; the same flaw exposed on the internet carries much higher risk.
+- **Vulnerabilidade:** uma fraqueza num sistema, código, configuração ou processo que pode ser explorada. Exemplo: um login que monta o SQL juntando o que a pessoa digitou.
+- **Ameaça:** alguém ou algo que pode explorar uma vulnerabilidade, como um atacante externo, uma pessoa mal-intencionada de dentro da organização ou varreduras automáticas na internet.
+- **Risco:** a chance de uma ameaça explorar uma vulnerabilidade, combinada com o dano que isso causaria. Uma vulnerabilidade sem ameaça que alcance o sistema tem risco baixo; a mesma falha exposta na internet tem risco bem maior.
 
-Do not treat these terms as synonyms. Naming a vulnerability is not the same as rating its risk.
+Não trate esses termos como sinônimos. Dar nome a uma vulnerabilidade não é o mesmo que classificar o risco dela.
 
-## CIA Triad
+## Tríade CIA
 
-- **Confidentiality:** prevents unauthorized access to information.
-- **Integrity:** protects data and systems from unauthorized or unintended modification.
-- **Availability:** keeps authorized users able to access systems and data when needed.
+- **Confidencialidade:** impede o acesso não autorizado à informação.
+- **Integridade:** protege dados e sistemas contra alterações não autorizadas ou não intencionais.
+- **Disponibilidade:** garante que usuários autorizados consigam acessar sistemas e dados quando precisam.
 
-When assessing a vulnerability, identify how it affects confidentiality, integrity, and availability. A flaw may affect more than one area.
+Ao avaliar uma vulnerabilidade, identifique como ela afeta a confidencialidade, a integridade e a disponibilidade. Uma falha pode afetar mais de uma área.
 
-## Risk Assessment
+## Avaliação de risco
 
-Use three core dimensions:
+Use três dimensões principais:
 
-- **Probability:** how likely the vulnerability is to be exploited. Consider exposure, attacker skill, existing controls, and known exploit activity.
-- **Impact:** what harm could result if it is exploited. Consider data exposure, fraud or alteration, operational disruption, and effects on users or the organization.
-- **Severity:** the overall priority based on probability and impact. State whether the evidence supports a low, medium, high, or critical rating, and explain the uncertainty.
+- **Probabilidade:** o quanto é provável que a vulnerabilidade seja explorada. Considere a exposição, a habilidade necessária do atacante, os controles existentes e se há exploração conhecida em andamento.
+- **Impacto:** o dano que a exploração poderia causar. Considere exposição de dados, fraude ou alteração, interrupção da operação e efeitos sobre usuários ou sobre a organização.
+- **Severidade:** a prioridade geral, com base na probabilidade e no impacto. Diga se as evidências sustentam uma classificação baixa, média, alta ou crítica, e explique a incerteza.
 
-Keep the conclusion evidence-based. Facts, assumptions, and unknowns should be clearly separated.
+Baseie a conclusão em evidências. Separe com clareza fatos, suposições e o que é desconhecido.
 
-## Response Priorities
+## Prioridades de resposta
 
-- **Immediate mitigations:** reduce exposure quickly, such as disabling the vulnerable feature, restricting access, adding validation or monitoring, changing credentials, or applying a temporary network control.
-- **Permanent fixes:** remove the root cause through secure design, patches, configuration changes, validation, least privilege, or architectural improvements.
-- **Verification:** test the fix, confirm related systems are protected, and monitor for recurrence.
+- **Mitigações imediatas:** reduzem a exposição rapidamente, por exemplo desativando a funcionalidade vulnerável, restringindo o acesso, adicionando validação ou monitoramento, trocando credenciais ou aplicando um controle de rede temporário.
+- **Correções definitivas:** eliminam a causa raiz com design seguro, patches, mudanças de configuração, validação, menor privilégio ou melhorias de arquitetura.
+- **Verificação:** teste a correção, confirme que os sistemas relacionados estão protegidos e monitore se o problema volta.
 
-## Remediation Reasoning
+## Raciocínio da remediação
 
-A useful remediation explanation identifies:
+Uma boa explicação de remediação identifica:
 
-- Which threat or attack path the action blocks.
-- Which CIA property it protects.
-- Why the action works at its control point.
-- Which residual risk remains.
-- How to verify that the control is effective.
+- Qual ameaça ou caminho de ataque a ação bloqueia.
+- Qual propriedade da tríade CIA ela protege.
+- Por que a ação funciona no ponto de controle em que é aplicada.
+- Qual risco residual permanece.
+- Como verificar se o controle é eficaz.
 
-Prefer this reasoning over presenting a patch or configuration change without context.
+Prefira esse raciocínio a apresentar um patch ou uma mudança de configuração sem contexto.
 
-## Good Practices
+## Boas práticas
 
-- **Never trust input:** use parameterized queries and validate data on the server side.
-- **Least privilege:** give users, services, and database accounts only the access they need.
-- **Protect secrets:** store passwords with a slow hash (bcrypt, Argon2) and keep credentials out of the code.
-- **Reduce exposure:** close ports and disable services that do not need to be reachable.
-- **Keep systems updated:** apply security patches and track dependency versions.
-- **Log and monitor:** record authentication attempts and alert on unusual behavior.
-- **Defense in depth:** do not rely on a single control; combine layers.
-- **Test only with authorization:** use your own lab systems; never test third-party systems without permission.
+- **Nunca confie na entrada:** use consultas parametrizadas e valide os dados no servidor.
+- **Menor privilégio:** dê a usuários, serviços e contas de banco de dados só o acesso de que precisam.
+- **Proteja segredos:** guarde senhas com hash lento (bcrypt, Argon2) e mantenha credenciais fora do código.
+- **Reduza a exposição:** feche portas e desative serviços que não precisam estar acessíveis.
+- **Mantenha tudo atualizado:** aplique patches de segurança e acompanhe as versões das dependências.
+- **Registre e monitore:** guarde as tentativas de autenticação e gere alertas para comportamentos incomuns.
+- **Defesa em profundidade:** não dependa de um único controle; combine camadas.
+- **Teste só com autorização:** use os seus próprios sistemas de laboratório; nunca teste sistemas de terceiros sem permissão.

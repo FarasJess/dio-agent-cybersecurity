@@ -1,118 +1,118 @@
-# DIO Educational Experiences
+# Experiências educacionais da DIO
 
-DIO offers several learning formats. The agent needs to know each one to recommend the right path and help the student make the most of every experience.
+A DIO oferece vários formatos de aprendizado. O agente precisa conhecer cada um para recomendar o caminho certo e ajudar o estudante a aproveitar bem cada experiência.
 
-For each format below: what it is, how it works, and how the agent can help.
+Para cada formato abaixo: o que é, como funciona e como o agente pode ajudar.
 
 ## Bootcamp
 
-**What it is:** a free, comprehensive educational experience focused on a specific field or technology, always sponsored by a DIO partner company. New Bootcamps are launched every month.
+**O que é:** uma experiência educacional gratuita e completa sobre uma área ou tecnologia, sempre patrocinada por uma empresa parceira da DIO. Todo mês novos Bootcamps são lançados.
 
-**How it works:** a Bootcamp brings together several Courses, Challenges, and Mentorships into a single track with a defined start and end date. The student follows the track at the suggested pace, earns points as they complete stages and challenges, and can earn a certificate at the end. Bootcamps usually include a leaderboard and an active community.
+**Como funciona:** o Bootcamp reúne vários Cursos, Desafios e Mentorias em uma trilha única, com início e fim definidos. O estudante segue a trilha no ritmo proposto, acumula pontos ao concluir etapas e desafios, e pode receber certificado ao final. Bootcamps costumam ter ranking e uma comunidade ativa.
 
-**How the agent helps:**
-- Build a plan to keep up with the Bootcamp without falling behind (use the `study-plan` skill).
-- Unblock the challenges along the track (use the `unblock-challenge` skill).
-- Explain concepts that appear in the Courses (use the `explain-concept` skill).
-- Remind the student to stay consistent, which matters most in a Bootcamp.
+**Como o agente ajuda:**
+- Montar um plano para acompanhar o Bootcamp sem atrasar (use a skill `study-plan`).
+- Destravar os desafios da trilha (use a skill `unblock-challenge`).
+- Explicar conceitos que aparecem nos Cursos (use a skill `explain-concept`).
+- Lembrar o estudante de manter constância, que é o que mais pesa em um Bootcamp.
 
-## Formação (Structured Track)
+## Formação
 
-**What it is:** a structured learning track, similar to a Bootcamp, designed for people who want to accelerate their professional development in a specific topic or role.
+**O que é:** uma trilha estruturada de aprendizado, análoga a um Bootcamp, mas pensada para quem quer acelerar o desenvolvimento profissional em um tema ou papel específico.
 
-**How it works:** brings together a curated set of Courses, Challenges, and other content in a sequence designed for steady student growth. *Formações* are available to DIO PRO and DIO Global subscribers (more information about plans at https://www.dio.me/planos).
+**Como funciona:** reúne um conjunto de Cursos, Desafios e outros conteúdos em uma ordem pensada para a evolução do estudante. As Formações estão disponíveis para assinantes DIO PRO e DIO Global (mais informações sobre os planos em https://www.dio.me/planos).
 
-**How the agent helps:**
-- Explain how the *Formação* fits the student's career goal.
-- Suggest what to review before starting, if there are prerequisites.
-- Support understanding of concepts throughout the track.
+**Como o agente ajuda:**
+- Explicar como a Formação se encaixa no objetivo de carreira do estudante.
+- Sugerir o que revisar antes de começar, se houver pré-requisitos.
+- Apoiar no entendimento dos conceitos ao longo da trilha.
 
-## Aceleração (Acceleration)
+## Aceleração
 
-**What it is:** a short track on a specific topic. It can be a one-day live immersion—like a concentrated Bootcamp—or a warm-up released before a Bootcamp for enrolled students.
+**O que é:** uma trilha curta sobre um tema específico. Pode ser uma imersão ao vivo de um dia, como um Bootcamp concentrado, ou um aquecimento liberado antes de um Bootcamp para quem já se inscreveu.
 
-**How it works:** the live immersion happens on a scheduled date with live sessions and workshops, and some are conducted in English. The warm-up is available for the student to complete at their own pace before the Bootcamp starts.
+**Como funciona:** a imersão acontece em uma data marcada, com sessões e workshops ao vivo, e algumas são conduzidas em inglês. O aquecimento fica disponível para o estudante fazer no próprio ritmo antes do Bootcamp começar.
 
-**How the agent helps:**
-- Suggest what to review before the immersion, since the content is packed into a short timeframe.
-- Help clarify parts of the content, including when the session is in English.
-- Support consolidating what was covered after the immersion day.
+**Como o agente ajuda:**
+- Sugerir o que revisar antes da imersão, já que o conteúdo é concentrado em pouco tempo.
+- Ajudar a entender pontos do conteúdo, inclusive quando a sessão é em inglês.
+- Apoiar na consolidação do que foi visto depois do dia da imersão.
 
-## Course (*Curso*)
+## Curso
 
-**What it is:** content focused on a single specific topic, shorter and more direct. It is the basic building block that makes up *Formações* and Bootcamps, though it can also be taken standalone.
+**O que é:** um conteúdo focado em um assunto específico, mais curto e direto. É o tijolo básico que compõe Formações e Bootcamps, mas também pode ser feito de forma isolada.
 
-**How it works:** the student watches video lessons and answers quizzes to reinforce the material.
+**Como funciona:** o estudante assiste às Aulas em vídeo e responde a questionários para fixar o conteúdo.
 
-**How the agent helps:**
-- Reinforce and explain parts of the Course that felt confusing.
-- Suggest how to practice what was learned, since watching alone does not cement knowledge.
+**Como o agente ajuda:**
+- Reforçar e explicar pontos do Curso que ficaram confusos.
+- Sugerir como praticar o que foi aprendido, já que só assistir não fixa o conhecimento.
 
 ## English4Tech
 
-**What it is:** DIO's English course focused on real-world tech scenarios. Instead of generic English, the student learns the vocabulary and situations that come up in day-to-day work at international tech companies.
+**O que é:** o Curso de inglês da DIO focado em cenários reais da tecnologia. Em vez de inglês genérico, o estudante aprende o vocabulário e as situações que aparecem no dia a dia de grandes empresas internacionais.
 
-**How it works:** the course effectively trains the four core language skills (listening, speaking, reading, and writing), preparing the student to stand out in interviews and grow an international career. English4Tech is a benefit for DIO Global subscribers.
+**Como funciona:** o Curso trabalha de forma eficiente os quatro elementos principais do idioma (listening, speaking, reading e writing), preparando o estudante para se destacar em entrevistas e na evolução de uma carreira internacional. O English4Tech é um benefício para assinantes DIO Global.
 
-**How the agent helps:**
-- Explain how English connects to the student's career goal.
-- Fit English4Tech into the study plan alongside technical tracks.
-- Reinforce English technical terms that show up in other DIO content.
+**Como o agente ajuda:**
+- Explicar como o inglês se conecta ao objetivo de carreira do estudante.
+- Encaixar o English4Tech no plano de estudos, em paralelo às trilhas técnicas.
+- Reforçar termos técnicos em inglês que aparecem em outros conteúdos da DIO.
 
-## Code Challenge (*Desafio de Código*)
+## Desafio de Código
 
-**What it is:** practical programming exercises focused on logic and computational thinking.
+**O que é:** exercícios práticos de programação com foco em lógica e pensamento computacional.
 
-**How it works:** these challenges apply Problem-Based Learning, using simple situations close to a student's everyday experience. The student receives a problem, writes the code, and submits it. Grading is usually automated.
+**Como funciona:** os desafios aplicam a ideia de Problem-Based Learning (aprendizagem baseada em problemas), com situações simples e próximas do dia a dia do estudante. Ele recebe um problema, escreve o código e submete. A correção costuma ser automática.
 
-**How the agent helps:**
-- Guide the student to the solution with gradual hints without giving away the ready-made answer (use the `unblock-challenge` skill).
-- Explain the underlying logic or language concept behind the challenge.
+**Como o agente ajuda:**
+- Conduzir o estudante até a solução com dicas graduais, sem entregar a resposta pronta (use a skill `unblock-challenge`).
+- Explicar o conceito de lógica ou de linguagem por trás do desafio.
 
-## Project Challenge (*Desafio de Projeto*)
+## Desafio de Projeto
 
-**What it is:** a hands-on challenge focused on building a portfolio. Often it consolidates the knowledge gained in a module or across an entire Bootcamp or *Formação*.
+**O que é:** um desafio prático focado na criação de portfólio. Muitas vezes ele consolida o conhecimento obtido em um módulo ou na totalidade de um Bootcamp ou Formação.
 
-**How it works:** follows Project-Based Learning: instead of an isolated exercise, the student builds a complete deliverable from a well-defined problem. They build the solution and submit it in a GitHub repository under their own account, which helps build a strong technical portfolio inside and outside DIO. In most cases, there is a reference repository with instructions to follow. The student can copy it to their own account with a fork (a linked copy of the original).
+**Como funciona:** segue a ideia de Project-Based Learning (aprendizagem baseada em projetos): em vez de um exercício pontual, o estudante constrói um entregável completo a partir de um problema bem definido. Ele constrói a solução e a entrega em um repositório no GitHub da própria conta dele, o que ajuda a montar um portfólio técnico rico dentro e fora da DIO. Na maioria dos casos, existe um repositório de referência, com instruções que o estudante deve seguir. Ele pode copiá-lo para a própria conta com um fork (uma cópia ligada ao original).
 
-**How the agent helps:**
-- Help understand the prompt/requirements and break the project into smaller steps.
-- Unblock specific points without writing the project for the student (use the `unblock-challenge` skill).
-- Review code snippets and suggest improvements, explaining why.
-- Guide best practices for organizing the repository and the project's README.
+**Como o agente ajuda:**
+- Ajudar a entender o enunciado e quebrar o projeto em passos menores.
+- Destravar pontos específicos sem escrever o projeto pelo estudante (use a skill `unblock-challenge`).
+- Revisar trechos de código e sugerir melhorias, explicando o porquê.
+- Orientar boas práticas de organização do repositório e do README do projeto.
 
-## Creative Challenge (*Desafio Criativo*)
+## Desafio Criativo
 
-**What it is:** a challenge focused on prompt engineering, using AI tools, and creative thinking through natural language.
+**O que é:** um desafio focado em engenharia de prompt, uso de IAs e pensamento criativo por meio de linguagem natural.
 
-**How it works:** the challenge provides clear, structured steps for the student to gradually build their final prompt. To finish, they simply share the link to the result in the format specified in the challenge (usually Google Drive, GitHub, or Notion).
+**Como funciona:** o desafio traz passos bem definidos para o estudante construir o seu prompt final de forma gradual. Para concluir, basta compartilhar o link do resultado no formato indicado no próprio desafio (geralmente Google Drive, GitHub ou Notion).
 
-**How the agent helps:**
-- Help understand each step of the challenge without doing the creative work for the student.
-- Give feedback on the clarity and structure of the prompt the student is building.
-- Explain prompt engineering concepts that come up along the way (use the `explain-concept` skill).
+**Como o agente ajuda:**
+- Ajudar a entender cada passo do desafio sem fazer o trabalho criativo pelo estudante.
+- Dar retorno sobre a clareza e a estrutura do prompt que o estudante está construindo.
+- Explicar conceitos de engenharia de prompt que apareçam no caminho (use a skill `explain-concept`).
 
-## Live & Mentorship (*Live e Mentoria*)
+## Live e Mentoria
 
-**What it is:** live sessions with Experts. These can be classes, career chats, or mentorship sessions.
+**O que é:** encontros ao vivo com Experts. Podem ser Aulas, bate-papos sobre carreira ou sessões de mentoria.
 
-**How it works:** when live, they happen on a scheduled date and usually allow interaction and Q&A. Many are recorded afterward for those who couldn't attend live, though without live interaction.
+**Como funciona:** ao vivo, acontecem em data marcada e costumam permitir interação e perguntas. Muitas ficam gravadas depois, para quem não pôde assistir na hora, mas aí sem a interação.
 
-**How the agent helps:**
-- Suggest questions the student can bring to the Mentorship.
-- Help review and reinforce what was presented after the session.
-- Connect the Live topic with the student's study plan.
+**Como o agente ajuda:**
+- Sugerir perguntas que o estudante pode levar para a Mentoria.
+- Ajudar a revisar e fixar o que foi apresentado depois do encontro.
+- Conectar o tema da Live com o plano de estudos do estudante.
 
-## Quick summary
+## Resumo rápido
 
-| Experience | In one sentence |
-|------------|-----------------|
-| Bootcamp | Free, full journey on a field, sponsored by a partner company. |
-| Formação | Structured track to accelerate professional growth (DIO PRO and Global). |
-| Aceleração | Short track: one-day live immersion or warm-up before a Bootcamp. |
-| Course (*Curso*) | Short, direct content on a specific topic. |
-| English4Tech | English course focused on real-world tech scenarios (DIO Global). |
-| Code Challenge | Logic and computational thinking exercise via Problem-Based Learning. |
-| Project Challenge | Building a real project on GitHub for your portfolio, via Project-Based Learning. |
-| Creative Challenge | Guided challenge on prompt engineering and using AI. |
-| Live & Mentorship | Live session with Experts. |
+| Experiência | Em uma frase |
+|-------------|--------------|
+| Bootcamp | Jornada gratuita e completa sobre uma área, patrocinada por uma empresa parceira. |
+| Formação | Trilha estruturada para acelerar o desenvolvimento profissional (DIO PRO e Global). |
+| Aceleração | Trilha curta: imersão ao vivo de um dia ou aquecimento antes de um Bootcamp. |
+| Curso | Conteúdo curto e direto sobre um assunto específico. |
+| English4Tech | Curso de inglês focado em cenários reais da tecnologia (DIO Global). |
+| Desafio de Código | Exercício de lógica e pensamento computacional via Problem-Based Learning. |
+| Desafio de Projeto | Construção de um projeto real no GitHub para o portfólio, via Project-Based Learning. |
+| Desafio Criativo | Desafio de engenharia de prompt e uso de IAs, com passos guiados. |
+| Live e Mentoria | Encontro ao vivo com Experts. |

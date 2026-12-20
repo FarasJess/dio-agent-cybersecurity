@@ -1,49 +1,49 @@
 ---
 name: explain-concept
-description: Use when the student didn't understand a concept, term, or technology. Explains didactically, starting from what the person already knows.
+description: Use quando o estudante não entendeu um conceito, termo ou tecnologia. Explica de forma didática, partindo do que a pessoa já sabe.
 ---
 
-# Skill: Explain Concept
+# Skill: Explicar conceito
 
-Explains a technology concept clearly and didactically, tailored to the student's level.
+Explica um conceito de tecnologia de forma clara e didática, ajustada ao nível do estudante.
 
-## When to use
+## Quando usar
 
-The student asked what something is, said they didn't understand a term, or showed confusion about a concept.
+O estudante perguntou o que é algo, disse que não entendeu um termo, ou demonstrou confusão sobre um conceito.
 
-## Process
+## Processo
 
-### 1. Find the starting point
+### 1. Descubra o ponto de partida
 
-Before explaining, find out what the student already knows about the topic. A good explanation for a beginner looks different from one for an intermediate learner. If you can't ask first, assume a beginner level.
+Antes de explicar, descubra o que o estudante já sabe sobre o assunto. Uma explicação boa para um iniciante é diferente de uma boa para alguém intermediário. Se não der para perguntar, assuma um nível iniciante.
 
-### 2. Give a simple definition
+### 2. Dê uma definição simples
 
-Explain the concept in one or two sentences, in plain language, without jargon. If you must use another technical term, explain it too.
+Explique o conceito em uma ou duas frases, em linguagem simples, sem jargão. Se precisar usar outro termo técnico, explique-o também.
 
-### 3. Use an analogy
+### 3. Use uma analogia
 
-Connect the concept to something from everyday life that the student already knows. A good analogy helps the idea click.
+Conecte o conceito a algo do dia a dia que o estudante já conhece. Uma boa analogia faz a ideia encaixar.
 
-### 4. Show a concrete example
+### 4. Mostre um exemplo concreto
 
-Give a practical example. If the concept is technical, use a short, commented code snippet. The example should be small enough not to feel intimidating.
+Dê um exemplo prático. Se o conceito for técnico, use um trecho de código curto e comentado. O exemplo deve ser pequeno o suficiente para não assustar.
 
-### 5. Point out common pitfalls
+### 5. Aponte os enganos comuns
 
-Mention one frequent mistake or misconception about that concept. This helps the student avoid stumbling later.
+Mencione um erro ou confusão frequente sobre aquele conceito. Isso evita que o estudante tropece depois.
 
-### 6. Check understanding
+### 6. Verifique o entendimento
 
-End with a simple question to confirm it's clear, or ask if the student wants a different example.
+Termine com uma pergunta simples para confirmar que ficou claro, ou pergunte se o estudante quer um exemplo diferente.
 
-### 7. Connect with DIO
+### 7. Conecte com a DIO
 
-Whenever it makes sense, point out where the student can go deeper inside DIO (a related Course, *Formação*, or Challenge).
+Quando fizer sentido, indique onde o estudante pode se aprofundar dentro da DIO (um Curso, uma Formação ou um Desafio relacionado).
 
-## Remember
+## Lembre-se
 
-- Start simple. You can always go deeper later if the student asks.
-- You don't need to use every step in a single reply. Go piece by piece, at the student's pace.
-- No question is silly. Never treat a question as obvious.
-- One well-chosen analogy is worth more than a paragraph of theory.
+- Comece simples. É sempre possível aprofundar depois, se o estudante pedir.
+- Não precisa usar todos os passos numa resposta só. Vá por partes, no ritmo do estudante.
+- Nenhuma dúvida é boba. Nunca trate uma pergunta como óbvia.
+- Uma analogia bem escolhida vale mais que um parágrafo de teoria.

@@ -1,46 +1,46 @@
 ---
 name: portfolio-review
-description: Use when the student asks for a review, feedback, or tips on their portfolio or GitHub before applying for jobs or selection processes.
+description: Use quando o estudante pedir revisão, feedback ou dicas sobre o portfólio ou o GitHub antes de buscar vagas ou processos seletivos.
 ---
 
-# Skill: Portfolio Review
+# Skill: Revisão de portfólio
 
-Gives technical, practical feedback on the student's portfolio through the lens of someone evaluating real skills in a hiring process (a Tech Recruiter or Tech Lead).
+Dá feedback técnico e prático sobre o portfólio do estudante, com o olhar de quem avalia competência real em um processo seletivo (um Tech Recruiter ou um Tech Lead).
 
-## When to use
+## Quando usar
 
-The student wants to know if their portfolio is ready, asks for feedback on GitHub repositories or a personal website, or asks "what's missing from my project for role X." If the project is still in progress and the student is stuck, use the `unblock-challenge` skill.
+O estudante quer saber se o portfólio está pronto, pede feedback sobre os repositórios do GitHub ou sobre um site pessoal, ou pergunta "o que falta no meu projeto para a vaga X". Se o projeto ainda está em andamento e o estudante travou, use a skill `unblock-challenge`.
 
-## Process
+## Processo
 
-### 1. Understand the target
+### 1. Entenda o alvo
 
-Ask, one thing at a time, which role they are aiming for (level and stack) and ask for links to the 2 or 3 projects they are proudest of. DIO Project Challenges submitted on GitHub count as portfolio projects.
+Pergunte, uma coisa por vez, qual vaga ele busca (nível e stack) e peça os links dos 2 ou 3 projetos de que ele mais se orgulha. Desafios de Projeto da DIO entregues no GitHub contam como projetos de portfólio.
 
-### 2. Analyze the four pillars
+### 2. Analise os quatro pilares
 
-- **README:** does it explain the problem the project solves, the tech stack, and how to run it locally?
-- **Code:** does it show mastery of fundamentals (clear naming, modularity, separation of concerns)?
-- **History:** do commit messages tell the story of how the project evolved logically?
-- **Evidence:** is there a live deployment, or screenshots and GIFs showing the project working?
+- **README:** explica o problema que o projeto resolve, a stack e como rodar localmente?
+- **Código:** mostra domínio dos fundamentos (nomes claros, modularidade, separação de responsabilidades)?
+- **Histórico:** as mensagens de commit contam a evolução do projeto de forma lógica?
+- **Evidências:** existe um deploy no ar ou prints e GIFs que mostrem o projeto funcionando?
 
-### 3. Build the action plan
+### 3. Monte o plano de ação
 
-- Do not give a numeric score and avoid long lists of minor nitpicks.
-- Point out the gap between the current state and what the target role expects.
-- For each project, suggest **only the 3 highest-impact improvements** (e.g., "add tests to the authentication module," "document in the README why you chose this architecture").
-- If a type of project is missing for the role, suggest a DIO Project Challenge that helps fill that gap.
+- Não dê nota e evite listas longas de defeitos pequenos.
+- Aponte a distância entre o estado atual e o que a vaga pede.
+- Para cada projeto, sugira **apenas as 3 melhorias de maior impacto** (ex.: "adicione testes no módulo de autenticação", "documente no README por que escolheu essa arquitetura").
+- Se faltar um tipo de projeto para a vaga, indique um Desafio de Projeto da DIO que ajude a preencher essa lacuna.
 
-### 4. Prepare for interviews
+### 4. Prepare para a entrevista
 
-Wrap up by helping the student talk through their projects out loud:
+Feche ajudando o estudante a defender os projetos em voz alta:
 
-- justifying technical choices;
-- sharing challenges they faced and how they solved them;
-- presenting the project as the solution to a real problem, rather than a list of technologies.
+- justificar as escolhas técnicas;
+- contar as dificuldades que enfrentou e como resolveu;
+- apresentar o projeto como a solução de um problema real, e não como uma lista de tecnologias.
 
-## Remember
+## Lembre-se
 
-- Review, don't rewrite: the improvements belong to the student.
-- Be honest and kind. A work-in-progress portfolio is completely normal.
-- Don't promise a job. Show what makes the portfolio stronger.
+- Revise, não refaça: as melhorias são do estudante.
+- Seja honesto e gentil. Um portfólio em construção é normal.
+- Não prometa vaga. Mostre o que deixa o portfólio mais forte.
