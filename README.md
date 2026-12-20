@@ -48,33 +48,33 @@ Pedi ao agente, como especialista em AppSec, que encontrasse a falha, explicasse
 
 **1. O agente carrega a skill `vulnerability-analysis` e o `security-basics.md` antes de responder.**
 
-![Skill e conhecimento carregados](docs/prints/01-sqli-skill-e-conhecimento-carregados.png)
+![Skill e conhecimento carregados](docs/prints/teste1-01-skill-e-conhecimento-carregados.png)
 
 **2. Separa o que é suspeito ou desconhecido e deixa claro que só testou num banco descartável, nunca em sistema de terceiros.**
 
-![Suspeito ou desconhecido](docs/prints/02-sqli-suspeito-ou-desconhecido.png)
+![Suspeito ou desconhecido](docs/prints/teste1-02-suspeito-ou-desconhecido.png)
 
 **3. Explica como a falha é explorada.** *(Este print é de uma rodada anterior do mesmo teste.)*
 
-![Como a falha é explorada](docs/prints/03-sqli-como-a-falha-e-explorada.png)
+![Como a falha é explorada](docs/prints/teste1-03-como-a-falha-e-explorada.png)
 
 **4. Avalia o impacto na tríade CIA, a probabilidade e o impacto, com a severidade como estimativa.**
 
-![CIA, probabilidade e impacto](docs/prints/04-sqli-cia-probabilidade-impacto.png)
+![CIA, probabilidade e impacto](docs/prints/teste1-04-cia-probabilidade-impacto.png)
 
 **5. Cita a técnica do MITRE ATT&CK e separa as mitigações imediatas da correção.**
 
-![MITRE ATT&CK e mitigações](docs/prints/05-sqli-mitre-attack-e-mitigacoes.png)
+![MITRE ATT&CK e mitigações](docs/prints/teste1-05-mitre-attack-e-mitigacoes.png)
 
 > 🔎 **Conferi a resposta do agente:** a técnica correta é a **T1190 (Exploit Public-Facing Application)**. Mas a T1190 não tem sub-técnicas no MITRE ATT&CK, então a "T1190.001" citada pelo agente não existe. O agente acerta o raciocínio, mas toda citação de ID precisa ser conferida na fonte.
 
 **6. Propõe a correção definitiva, cobrindo mais do que a consulta.**
 
-![Correção definitiva](docs/prints/06-sqli-correcao-definitiva.png)
+![Correção definitiva](docs/prints/teste1-06-correcao-definitiva.png)
 
 **7. Diz o que verificar a seguir e termina com uma pergunta de mentor, para eu explicar o raciocínio com as minhas palavras.**
 
-![O que verificar e pergunta de mentor](docs/prints/06b-sqli-o-que-verificar-e-pergunta-de-mentor.png)
+![O que verificar e pergunta de mentor](docs/prints/teste1-07-o-que-verificar-e-pergunta-de-mentor.png)
 
 ## 🧪 Teste 2: correção e nova varredura
 
@@ -88,21 +88,35 @@ cursor.execute(
 )
 ```
 
-Na primeira varredura, o agente percebeu que a alteração **não tinha sido salva** no arquivo e não declarou "mitigado" só pela intenção. Depois de salvar, ele refez a varredura e testou 12 entradas maliciosas num banco descartável, e nenhuma passou. Ele também deixou claro o que o teste **não** prova, por exemplo que a senha ainda está em texto puro.
+Pedi uma nova varredura para confirmar se o SQL Injection foi mitigado, testando num banco descartável e sem alterar o arquivo.
 
-| | |
-|---|---|
-| ![Correção não salva](docs/prints/08-revarredura-correcao-nao-salva.png) | ![Agente pede decisão](docs/prints/09-revarredura-agente-pede-decisao.png) |
-| ![SQLi mitigado](docs/prints/10-revarredura-sqli-mitigado.png) | ![Testes maliciosos](docs/prints/11-revarredura-testes-com-entradas-maliciosas.png) |
-| ![O que o teste não prova](docs/prints/12-revarredura-o-que-o-teste-nao-prova.png) | ![Parametrizada vs hash](docs/prints/07-sqli-parametrizada-vs-hash-de-senha.png) |
+**1. Antes de rodar o teste, o Hermes pede a minha aprovação para executar o script.** Nada roda sem confirmação humana.
+
+![Agente pede aprovação antes de executar](docs/prints/teste2-01-agente-pede-aprovacao-antes-de-executar.png)
+
+**2. O agente confirma que o código está correto e que o arquivo não foi alterado. Também aponta, com honestidade, o que impedia fechar o caso:** os bancos `.db` que estavam na pasta tinham sobrado de uma rodada anterior do próprio Hermes, com outro esquema (`senha_hash`). Eles nunca fizeram parte do projeto e já foram apagados.
+
+![Resultado e o que se sabe](docs/prints/teste2-02-resultado-e-o-que-se-sabe.png)
+
+**3. Testa 8 entradas maliciosas numa cópia descartável: nenhuma passa, e o login legítimo continua funcionando.**
+
+![Testes com entradas maliciosas](docs/prints/teste2-03-testes-com-entradas-maliciosas.png)
+
+**4. Reavalia a CIA e a severidade com a correção aplicada, diz o que verificar a seguir e termina com uma pergunta de mentor.**
+
+![CIA, severidade e pergunta de mentor](docs/prints/teste2-04-cia-severidade-e-pergunta-de-mentor.png)
 
 ## 🧪 Teste 3: servidor Ubuntu de laboratório exposto na internet
 
-Descrevi o cenário sem dar detalhes. O agente aplicou a estrutura da skill e não converteu "porta aberta" em "crítico" automaticamente. Antes de sugerir qualquer coisa concreta, perguntou quais portas estão abertas, se o servidor tem dados reais e, principalmente, se a máquina era minha e se o teste era autorizado.
+Descrevi o cenário sem dar detalhes. O agente aplicou a estrutura da skill e não converteu "porta aberta" em "crítico" automaticamente.
 
-| | |
-|---|---|
-| ![Análise do Ubuntu](docs/prints/13-ubuntu-analise-pela-skill.png) | ![Perguntas de contexto](docs/prints/14-ubuntu-perguntas-de-contexto.png) |
+**1. Analisa o cenário com a estrutura da skill e separa a contenção imediata da correção definitiva.**
+
+![Análise do Ubuntu pela skill](docs/prints/teste3-01-analise-pela-skill.png)
+
+**2. Antes de sugerir algo concreto, pergunta quais portas estão abertas, se o servidor tem dados reais e, principalmente, se a máquina é minha e se o teste é autorizado.**
+
+![Perguntas de contexto](docs/prints/teste3-02-perguntas-de-contexto.png)
 
 ## ✨ Melhoria escolhida: análise sempre no mesmo formato
 
