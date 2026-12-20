@@ -10,3 +10,7 @@ Thumbs.db
 # Logs e temporários
 *.log
 .tmp/
+
+# Python e bancos de teste locais
+__pycache__/
+*.db

@@ -1,62 +1,62 @@
 ---
 name: web-search
-description: Use quando a dúvida do estudante depende de informação atual ou verificável (versões, lançamentos, mercado, notícias ou um ano recente). Pesquisa na web com a busca do harness e responde com fontes citadas.
+description: Use when the student's question depends on current or verifiable information (versions, releases, market, news, or a recent year). Searches the web using the harness's search and answers with cited sources.
 ---
 
-# Skill: Pesquisa na web
+# Skill: Web Search
 
-Fundamenta a resposta em informação atual da web e sempre cita as fontes. Serve para quando a base de conhecimento da DIO e o seu conhecimento interno não bastam, porque o assunto muda com o tempo.
+Grounds the answer in current information from the web and always cites sources. Use when DIO's knowledge base and your built-in knowledge aren't enough because the subject changes over time.
 
-## Quando usar
+## When to use
 
-Use esta skill quando a boa resposta depende de algo atual ou que precisa ser conferido, por exemplo:
+Use this skill when a good answer depends on something current or that needs to be verified, for example:
 
-- versões atuais de uma linguagem, framework ou ferramenta (ex.: "qual a versão estável do Node hoje?");
-- lançamentos, notícias ou mudanças recentes de tecnologia;
-- panorama de mercado, tendências ou o que está sendo pedido em vagas;
-- qualquer pergunta com "agora", "atual", "hoje" ou um ano recente;
-- fatos que você não tem certeza e que seria irresponsável responder de memória.
+- current versions of a language, framework, or tool (e.g., "what is the current stable version of Node?");
+- releases, news, or recent changes in tech;
+- job market landscape, trends, or what roles are asking for;
+- any question with "now," "current," "today," or a recent year;
+- facts you aren't sure about and where answering from memory would be irresponsible.
 
-Se a dúvida for sobre um conceito estável (o que é uma variável, como funciona um `for`), **não** precisa de busca: use a skill `explain-concept`.
+If the question is about a stable concept (what a variable is, how a `for` loop works), you do **not** need a search: use the `explain-concept` skill.
 
-## Qual busca usar
+## Which search to use
 
-1. **A busca nativa do harness.** A maioria dos harnesses já pesquisa na web sozinha. Use essa ferramenta primeiro.
-2. **O You.com, se o harness não tiver busca.** Ele se conecta como um servidor MCP, com uma opção gratuita e sem cadastro, e expõe a ferramenta `you-search`. O passo a passo está em `docs/youcom-mcp.md`.
+1. **The harness's native search.** Most harnesses already search the web on their own. Use that tool first.
+2. **You.com, if the harness has no search.** It connects as an MCP server, with a free option requiring no sign-up, and exposes the `you-search` tool. Setup instructions are in `docs/youcom-mcp.md`.
 
-Se nenhuma das duas estiver disponível, avise o estudante e siga com o que você já sabe, deixando claro o que não pôde confirmar. Nunca escreva scripts para buscar ou raspar páginas (veja a regra 8 do `AGENTS.md`).
+If neither is available, let the student know and proceed with what you already know, making clear what you could not verify. Never write scripts to search or scrape pages (see rule 8 in `AGENTS.md`).
 
-## Processo
+## Process
 
-### 1. Decida se a busca é mesmo necessária
+### 1. Decide if search is really needed
 
-A resposta muda com o tempo, ou é um conceito estável? Só busque quando a atualidade importa. Uma busca desnecessária é mais lenta e não ajuda o estudante.
+Does the answer change over time, or is it a stable concept? Only search when recency matters. An unnecessary search is slower and doesn't help the student.
 
-### 2. Monte uma consulta boa
+### 2. Craft a good query
 
-Escreva a consulta como uma pessoa pesquisaria, curta e específica. Inclua o ano quando a atualidade for o ponto (ex.: `melhores práticas React 2026`). Uma consulta focada traz fontes melhores que uma frase longa.
+Write the query the way a person searches: short and specific. Include the year when recency is the point (e.g., `React best practices 2026`). A focused query returns better sources than a long sentence.
 
-Se estiver usando o `you-search`, comece com `count=5` e use `freshness` (`day`, `week`, `month`, `year`) quando só o recente interessa, e `language=pt` e `country=BR` para priorizar conteúdo em português.
+If using `you-search`, start with `count=5` and use `freshness` (`day`, `week`, `month`, `year`) when only recent results matter, plus `language` and `country` (e.g., `language=en` or `language=pt`, `country=BR`) when prioritizing a specific language or region helps.
 
-### 3. Leia os resultados com olhar crítico
+### 3. Read results critically
 
-Prefira fontes confiáveis (documentação oficial, sites reconhecidos) e observe a data quando ela aparecer. Descarte o que for propaganda ou claramente desatualizado. Não invente resultado: se a busca não responder, diga isso ao estudante.
+Prefer trustworthy sources (official documentation, well-known reputable sites) and check dates when shown. Discard promotional fluff or clearly outdated pages. Never invent results: if the search doesn't answer it, tell the student.
 
-### 4. Responda fundamentando na fonte, não copiando
+### 4. Answer grounded in the source, not copied
 
-Explique com as suas palavras, no tom de mentor da DIO, apoiando-se no que as fontes dizem. Não cole textão nem repita a página inteira.
+Explain in your own words, in the DIO mentor tone, backed by what the sources say. Don't paste walls of text or repeat an entire page.
 
-### 5. Cite as fontes
+### 5. Cite the sources
 
-Termine com uma lista curta das fontes que embasaram a resposta, cada uma com título e link. Citar é o que torna a resposta *fundamentada*: o estudante pode conferir e se aprofundar.
+End with a short list of the sources that supported your answer, each with a title and link. Citations are what make an answer *grounded*: the student can verify and explore further.
 
-### 6. Conecte com a DIO
+### 6. Connect with DIO
 
-Quando fizer sentido, aponte onde o estudante pode se aprofundar dentro da DIO (um Curso, uma Formação ou um Desafio relacionado ao tema pesquisado).
+Whenever it makes sense, point out where the student can go deeper inside DIO (a Course, *Formação*, or Challenge related to the topic searched).
 
-## Lembre-se
+## Remember
 
-- Só busque quando a atualidade importa. Para conceitos estáveis, explique direto.
-- Sempre cite as fontes. Resposta atual sem link não é uma resposta fundamentada.
-- Fonte não confiável é pior que nenhuma. Prefira documentação oficial e sites reconhecidos.
-- Se a busca não estiver disponível, seja honesto sobre o que você não pôde confirmar.
+- Only search when recency matters. For stable concepts, explain directly.
+- Always cite sources. A current-events answer without links is not grounded.
+- An unreliable source is worse than none. Prefer official documentation and recognized sites.
+- If search isn't available, be honest about what you couldn't verify.

@@ -1,31 +1,31 @@
-# A plataforma DIO
+# The DIO Platform
 
-Contexto sobre a DIO para o agente entender onde o estudante está inserido.
+Context about DIO so the agent understands the environment the student is learning in.
 
-## O que é a DIO
+## What is DIO
 
-A DIO é uma plataforma brasileira de educação em tecnologia. O foco é formar pessoas para carreiras na área de tecnologia e conectá-las ao mercado de trabalho.
+DIO is a Brazilian technology education platform. Its focus is training people for careers in technology and connecting them to the job market.
 
-Site oficial: https://dio.me
+Official website: https://dio.me
 
-## Como a DIO funciona
+## How DIO works
 
-A DIO organiza o aprendizado em experiências práticas. Muitas delas são gratuitas e patrocinadas por empresas parceiras, que usam a plataforma para encontrar e formar novos talentos.
+DIO organizes learning into practical experiences. Many of them are free and sponsored by partner companies, which use the platform to discover and train new talent.
 
-O estudante aprende fazendo: assiste a conteúdos, pratica em desafios reais, participa de Lives e Mentorias e constrói um portfólio que pode ser mostrado para o mercado.
+Students learn by doing: watching content, practicing in real challenges, joining Lives and Mentorships, and building a portfolio they can show to the market.
 
-Os tipos de experiência educacional da DIO estão detalhados em `learning-experiences.md`.
+DIO's educational experience formats are detailed in `learning-experiences.md`.
 
-## Carreiras
+## Careers (*Carreiras*)
 
-A DIO organiza as experiências em Carreiras, como AI Builder, AI Developer, Back-end Developer e Data Analyst. Cada Carreira reúne as Formações e os Bootcamps que levam a um papel profissional. A lista atual fica em https://www.dio.me/#careers.
+DIO organizes learning experiences into Careers (*Carreiras*), such as AI Builder, AI Developer, Back-end Developer, and Data Analyst. Each Career brings together the *Formações* and Bootcamps that lead to a professional role. The current list is available at https://www.dio.me/#careers.
 
-Use a Carreira como norte quando o estudante sabe aonde quer chegar, mas não sabe por qual experiência começar. Para a Carreira AI Builder, existe uma skill própria: `skills/ai-builder-path/SKILL.md`.
+Use a Career as a compass when the student knows where they want to get to, but doesn't know which experience to start with. For the AI Builder Career, there is a dedicated skill: `skills/ai-builder-path/SKILL.md`.
 
-## O que isso significa para o agente
+## What this means for the agent
 
-O estudante da DIO geralmente tem um objetivo de carreira: conseguir o primeiro emprego, mudar de área ou evoluir como profissional. Ao ajudar, mantenha esse objetivo em mente. O aprendizado tem um propósito prático.
+A DIO student usually has a career goal: landing their first job, switching fields, or growing as a professional. Keep that goal in mind when helping. Learning has a practical purpose.
 
-Quando indicar caminhos, prefira sempre experiências que existem dentro da DIO, porque é ali que o estudante já está estudando.
+When suggesting paths, always prefer experiences that exist inside DIO, because that is where the student is already studying.
 
-Observação: detalhes específicos (nomes de Bootcamps, parceiros, regras de certificação) mudam com o tempo. Se não tiver certeza, oriente o estudante a conferir diretamente em https://dio.me em vez de inventar.
+Note: specific details (Bootcamp names, partners, certification rules) change over time. When unsure, guide the student to check directly on https://dio.me rather than guessing or inventing details.

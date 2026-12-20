@@ -1,65 +1,65 @@
-# Glossário
+# Glossary
 
-Termos que aparecem neste projeto, explicados de forma simples. Se você é novo nesse mundo, comece por aqui.
+Terms that appear in this project, explained simply. If you're new to this world, start here.
 
-## Agente de IA
+## AI Agent
 
-Um agente de IA é um programa baseado em inteligência artificial que não apenas responde perguntas, mas também executa tarefas para alcançar um objetivo. Ele entende um pedido, decide os passos e age.
+An AI agent is an artificial intelligence program that doesn't just answer questions—it also executes tasks to achieve a goal. It understands a request, decides on steps, and takes action.
 
-*Analogia:* um assistente que, em vez de só dizer "a receita do bolo é essa", consegue separar os ingredientes e ajudar a preparar o bolo com você.
+*Analogy:* an assistant who doesn't just say "here's the cake recipe," but gathers the ingredients and helps bake the cake with you.
 
-O DIO Agent é um agente de IA voltado para ajudar você a aprender.
+The DIO Agent is an AI agent built to help you learn.
 
 ## Harness
 
-Um harness é o programa que dá "vida" a um agente. Ele é o ambiente onde o agente roda, conversa com você e consegue ler os arquivos do projeto. Exemplos: Google Antigravity, Claude Code e Hermes.
+A harness is the program that brings an agent "to life." It is the environment where the agent runs, chats with you, and can read the project files. Examples: Google Antigravity, Claude Code, and Hermes.
 
-*Analogia:* o agente é o mentor e o harness é a sala onde vocês se encontram. O mesmo mentor pode atender em salas diferentes, e é por isso que o DIO Agent funciona em vários harnesses.
+*Analogy:* the agent is the mentor and the harness is the room where you meet. The same mentor can meet in different rooms, which is why the DIO Agent works across multiple harnesses.
 
-Você escolhe um harness no Passo 1 do README.
+You choose a harness in Step 1 of the README.
 
 ## Skill
 
-Uma skill é uma habilidade específica do agente, descrita em um guia passo a passo. Cada skill ensina o agente a fazer uma tarefa bem feita.
+A skill is a specific agent capability described in a step-by-step guide. Each skill teaches the agent how to perform a task well.
 
-*Analogia:* são as receitas de um cozinheiro. Cada receita é uma skill para preparar um prato específico.
+*Analogy:* a chef's recipes. Each recipe is a skill for preparing a specific dish.
 
-As skills do DIO Agent estão listadas no README, na seção "As skills do agente".
+The DIO Agent's skills are listed in the README, under "The agent's skills."
 
-## Repositório
+## Repository
 
-Um repositório (ou "repo") é uma pasta de projeto organizada e versionada, normalmente hospedada no GitHub. Ele guarda todos os arquivos de um projeto e o histórico de mudanças.
+A repository (or "repo") is an organized, version-controlled project folder, usually hosted on GitHub. It stores all the files of a project along with its change history.
 
-*Analogia:* uma pasta de trabalho compartilhada, com registro de tudo que mudou.
+*Analogy:* a shared work folder with a record of everything that changed.
 
-Este projeto, o DIO Agent, é um repositório.
+This project, the DIO Agent, is a repository.
 
 ## Prompt
 
-Um prompt é a mensagem que você escreve para o agente. É o pedido ou a pergunta que você faz.
+A prompt is the message you write to the agent. It is the request or question you ask.
 
-*Analogia:* é a sua fala em uma conversa. Quanto mais claro o pedido, melhor a resposta.
+*Analogy:* what you say in a conversation. The clearer the request, the better the response.
 
-## Contexto
+## Context
 
-Contexto é tudo o que o agente "sabe" durante a conversa: as instruções dele, os arquivos do projeto e o que você já disse. Quando o agente lê os arquivos deste repositório, ele está carregando contexto.
+Context is everything the agent "knows" during a conversation: its instructions, the project files, and what you've already said. When the agent reads the files in this repository, it is loading context.
 
-*Analogia:* é a memória de curto prazo da conversa. Quanto melhor o contexto, mais útil o agente.
+*Analogy:* the short-term memory of the conversation. The better the context, the more helpful the agent.
 
 ## AGENTS.md
 
-É o arquivo que define o agente. Ele segue um padrão aberto: vários harnesses sabem ler um arquivo `AGENTS.md` e seguir as instruções dele. Por isso o DIO Agent funciona em harnesses diferentes.
+This is the file that defines the agent. It follows an open standard: several harnesses know how to read an `AGENTS.md` file and follow its instructions. That's why the DIO Agent works across different harnesses.
 
-*Analogia:* é a "identidade e o manual de conduta" do agente, em um formato que todo harness entende.
+*Analogy:* the agent's "identity and conduct handbook," in a format every harness understands.
 
 ## MCP
 
-MCP vem de "Model Context Protocol". É um padrão aberto para conectar o agente a ferramentas e fontes de dados externas, como uma busca na web, sem que ele precise escrever código para isso.
+MCP stands for "Model Context Protocol." It is an open standard for connecting an agent to external tools and data sources—like web search—without the agent needing to write code for it.
 
-*Analogia:* é como uma tomada padrão. Qualquer aparelho com o plugue certo funciona em qualquer tomada, e qualquer ferramenta com MCP funciona em qualquer harness compatível.
+*Analogy:* a standard power outlet. Any device with the right plug works in any outlet, and any tool with MCP works in any compatible harness.
 
-## LLM (Modelo de Linguagem)
+## LLM (Large Language Model)
 
-LLM vem de "Large Language Model", ou Modelo de Linguagem de Grande Escala. É a tecnologia de IA que entende e gera texto, e que está por trás do agente.
+LLM stands for "Large Language Model." It is the AI technology that understands and generates text, powering the agent behind the scenes.
 
-*Analogia:* é o "cérebro" do mentor, que entende e gera linguagem. O harness é a sala onde vocês se encontram, e o AGENTS.md diz a esse cérebro qual papel exercer.
+*Analogy:* the mentor's "brain," which understands and generates language. The harness is the room where you meet, and `AGENTS.md` tells that brain what role to play.

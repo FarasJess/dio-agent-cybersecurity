@@ -1,7 +1,7 @@
-# DIO Agent no Claude Code
+# DIO Agent in Claude Code
 
-Este projeto segue o padrão aberto **AGENTS.md** como fonte única de verdade.
+This project follows the open **AGENTS.md** standard as its single source of truth.
 
-Todas as instruções do agente estão no arquivo `AGENTS.md`, importado abaixo. Não há configuração separada para o Claude Code: o que vale para qualquer harness vale aqui também.
+All agent instructions are in `AGENTS.md`, imported below. There is no separate configuration for Claude Code: what applies to any harness applies here too.
 
 @AGENTS.md
