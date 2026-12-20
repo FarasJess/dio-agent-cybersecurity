@@ -176,6 +176,18 @@ dio-agent-cybersecurity/
 
 ---
 
+## 💡 O que aprendi
+
+Eu achava, como muita gente, que o que torna um agente de IA inteligente é estar conectado à internet e poder buscar informação em qualquer lugar. Com este projeto, aprendi que o comportamento do agente depende muito de como a gente o instrui, prepara e refina.
+
+Nenhum modelo foi treinado aqui. O Hermes roda no meu computador e usa um modelo gratuito na nuvem, e ainda assim, com a skill, ele agiu de forma mais profissional que o Gemini, um modelo muito maior. A skill não deu ao agente mais conhecimento. Ela deu um método: perguntar antes de agir, separar fatos de suposições e explicar o porquê de cada correção.
+
+Mas a skill não substitui a revisão humana. Mesmo seguindo o roteiro, o agente citou uma sub-técnica do MITRE ATT&CK que não existe. O modelo traz o conhecimento, a skill traz o método, e a pessoa continua responsável por conferir.
+
+Na minha opinião, as skills vão fazer uma diferença ainda maior no futuro. Ataque e defesa evoluem o tempo todo, e o jeito de usar IA em segurança vai evoluir junto. Treinar um modelo de novo leva meses, mas uma skill é um arquivo de texto que pode ser atualizado no mesmo dia em que surge uma técnica nova. Como quem ataca também pode usar IA e skills, quem defende precisa manter as suas sempre atualizadas para ficar à frente dessa evolução.
+
+---
+
 ## 👩‍💻 Autora
 
 **Jessica Maia De Oliveira** · [GitHub](https://github.com/FarasJess)
