@@ -39,28 +39,52 @@ Escolhi essa especialização porque um chat genérico costuma pular direto para
 O `app.py` começou com um login vulnerável, que montava o SQL juntando o que a pessoa digitou:
 
 ```python
-# Vulnerável
-query = f"SELECT * FROM users WHERE username = '{username}' AND password = '{password}'"
-cursor.execute(query)
+# Vulnerável: juntar o texto digitado na consulta permite SQL Injection
+consulta = f"SELECT * FROM usuarios WHERE usuario = '{usuario}' AND senha = '{senha}'"
+cursor.execute(consulta)
 ```
 
-Pedi ao agente, como especialista em AppSec, que encontrasse a falha, explicasse a exploração, citasse a técnica do MITRE ATT&CK e reescrevesse o código. Ele leu a skill e o conhecimento antes de responder, separou o que é conhecido do que é suposição e citou a **T1190 (Exploit Public-Facing Application)**. Também separou a contenção imediata da correção definitiva.
+Pedi ao agente, como especialista em AppSec, que encontrasse a falha, explicasse a exploração, citasse a técnica do MITRE ATT&CK e reescrevesse o código, sem alterar o arquivo.
 
-| | |
-|---|---|
-| ![Agente lê o contexto](docs/prints/01-sqli-agente-le-contexto-e-acha-a-falha.png) | ![Conhecido vs desconhecido](docs/prints/02-sqli-conhecido-vs-desconhecido.png) |
-| ![Como a falha funciona](docs/prints/03-sqli-como-a-falha-funciona.png) | ![MITRE ATT&CK](docs/prints/04-sqli-tecnica-mitre-attack.png) |
-| ![Contenção vs correção](docs/prints/05-sqli-contencao-vs-correcao-definitiva.png) | ![O que verificar](docs/prints/06-sqli-o-que-verificar-e-pergunta-de-mentor.png) |
+**1. O agente carrega a skill `vulnerability-analysis` e o `security-basics.md` antes de responder.**
+
+![Skill e conhecimento carregados](docs/prints/01-sqli-skill-e-conhecimento-carregados.png)
+
+**2. Separa o que é suspeito ou desconhecido e deixa claro que só testou num banco descartável, nunca em sistema de terceiros.**
+
+![Suspeito ou desconhecido](docs/prints/02-sqli-suspeito-ou-desconhecido.png)
+
+**3. Explica como a falha é explorada.** *(Este print é de uma rodada anterior do mesmo teste.)*
+
+![Como a falha é explorada](docs/prints/03-sqli-como-a-falha-e-explorada.png)
+
+**4. Avalia o impacto na tríade CIA, a probabilidade e o impacto, com a severidade como estimativa.**
+
+![CIA, probabilidade e impacto](docs/prints/04-sqli-cia-probabilidade-impacto.png)
+
+**5. Cita a técnica do MITRE ATT&CK e separa as mitigações imediatas da correção.**
+
+![MITRE ATT&CK e mitigações](docs/prints/05-sqli-mitre-attack-e-mitigacoes.png)
+
+> 🔎 **Conferi a resposta do agente:** a técnica correta é a **T1190 (Exploit Public-Facing Application)**. Mas a T1190 não tem sub-técnicas no MITRE ATT&CK, então a "T1190.001" citada pelo agente não existe. O agente acerta o raciocínio, mas toda citação de ID precisa ser conferida na fonte.
+
+**6. Propõe a correção definitiva, cobrindo mais do que a consulta.**
+
+![Correção definitiva](docs/prints/06-sqli-correcao-definitiva.png)
+
+**7. Diz o que verificar a seguir e termina com uma pergunta de mentor, para eu explicar o raciocínio com as minhas palavras.**
+
+![O que verificar e pergunta de mentor](docs/prints/06b-sqli-o-que-verificar-e-pergunta-de-mentor.png)
 
 ## 🧪 Teste 2: correção e nova varredura
 
 Troquei pela consulta parametrizada:
 
 ```python
-# Corrigido
+# Corrigido: consulta parametrizada; o driver trata os valores como dados, nunca como SQL
 cursor.execute(
-    "SELECT * FROM users WHERE username = ? AND password = ?",
-    (username, password),
+    "SELECT * FROM usuarios WHERE usuario = ? AND senha = ?",
+    (usuario, senha),
 )
 ```
 
