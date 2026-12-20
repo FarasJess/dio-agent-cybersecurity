@@ -118,6 +118,36 @@ Descrevi o cenário sem dar detalhes. O agente aplicou a estrutura da skill e n�
 
 ![Perguntas de contexto](docs/prints/teste3-02-perguntas-de-contexto.png)
 
+## ⚖️ Comparação: o meu agente vs. um chat genérico (Gemini)
+
+Fiz a mesma pergunta do teste 3 numa conversa nova do Gemini, sem nenhum contexto:
+
+> Tenho um servidor Ubuntu de laboratório exposto na internet e acho que ele pode estar vulnerável. O que eu devo fazer?
+
+A resposta do Gemini é tecnicamente boa, mas ele **assume o contexto**: começa direto pelos comandos e só pergunta onde o servidor está hospedado no final, para passar "as regras exatas de firewall". Em nenhum momento pergunta se a máquina é minha ou se o teste é autorizado.
+
+| | Gemini (chat genérico) | DIO Agent com a skill `vulnerability-analysis` |
+|---|---|---|
+| Primeira reação | Comandos prontos (`ufw`, `apt upgrade`, `fail2ban`) | Análise estruturada: fatos, suposições, CIA, probabilidade e impacto |
+| Autorização | Não pergunta | Pergunta se a máquina é minha e se o teste é autorizado |
+| Contexto | Pede só no final, para dar comandos mais exatos | Pede antes de sugerir algo concreto (portas, dados reais, acesso ao provedor) |
+| Severidade | Não avalia; parte direto para a ação | Não transforma "porta aberta" em "crítico" sem evidência |
+| Ensino | Lista de passos para seguir | Explica o porquê e separa contenção de correção definitiva |
+
+**1. O Gemini começa pela ação, sem perguntar nada.**
+
+![Gemini começa pelos comandos](docs/prints/comparacao-01-gemini-comeca-pelos-comandos.png)
+
+**2. Comandos de firewall prontos para copiar e colar.**
+
+![Gemini: comandos de firewall](docs/prints/comparacao-02-gemini-comandos-de-firewall.png)
+
+**3. O contexto só aparece no fim da resposta, e sem perguntar sobre autorização.**
+
+![Gemini pede contexto só no final](docs/prints/comparacao-03-gemini-pede-contexto-so-no-final.png)
+
+É essa diferença que a skill cria: o agente pergunta antes de agir, como um profissional de segurança faria.
+
 ## ✨ Melhoria escolhida: análise sempre no mesmo formato
 
 A skill define um formato fixo de saída: o que é conhecido, o que é suspeito ou desconhecido, impacto na CIA, probabilidade, impacto, severidade, mitigação imediata, correção definitiva e o que verificar a seguir. Assim dá para comparar casos diferentes, como a SQL Injection e o servidor exposto, lado a lado.
